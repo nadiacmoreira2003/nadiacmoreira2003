@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Nadia Moreira 👋
 
-<!--
-**nadiacmoreira2003/nadiacmoreira2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a quantitative researcher and educator specialized in econometrics, causal inference, and business analytics. With a Ph.D. in Accounting & Management, a Master's in Mathematics, and 10+ years of experience in applied quantitative research, I use data to generate clear, reliable insights for decision-making.
 
-Here are some ideas to get you started:
+At FUCAPE Business School, I coordinate the graduate program and teach Econometrics, Data Analysis, and Programming for Data Analysis at the master's and doctoral levels.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Expertise
+- Applied econometrics
+- Causal inference
+- Business analytics
+- NLP and text analytics
+- Financial disclosure research
+- Quantitative decision support
+
+## Technical Stack
+- Python (Pandas, NumPy, Scikit-learn, Statsmodels)
+- Stata
+- SAS
+- SQL
+- R
+
+## Methods
+- Panel data
+- Difference-in-Differences
+- Instrumental variables
+- Logit/Probit
+- Time series
+- Sentiment analysis
+- Text-as-data methods
+
+## Featured Topics
+- Data-driven business insights
+- Econometric modeling
+- Corporate communication analysis
+- Market outcomes
+- Financial text analytics
+- Applied quantitative research
+
+## Contact
+- LinkedIn: [Nadia Cardoso Moreira](https://www.linkedin.com/in/nadia-cardoso-moreira-302b4220/)
+- Email: [nadiacmoreira@gmail.com](mailto:nadiacmoreira@gmail.com)
